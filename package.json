@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-note",
+  "version": "1.0.0",
+  "description": "Append timestamped bullet points to an Obsidian inbox file",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build --compile --minify --target=bun src/index.ts --outfile=note",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
